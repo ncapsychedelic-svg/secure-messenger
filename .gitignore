@@ -1,0 +1,11 @@
+*.key
+*.pem
+__pycache__/
+*.pyc
+*.db
+keys/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
